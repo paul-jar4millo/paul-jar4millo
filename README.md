@@ -1,80 +1,26 @@
 # Paúl Jaramillo
 
-**Software developer with an infrastructure habit.** Proxmox, LXC, Linux, networking.
+Junior software developer building backend features, automation and CI/CD with C#/.NET, Python and JavaScript. I’m building toward cloud engineering through DevOps.
 
-📍 Jalisco, México · UTC−6 
-🗣️ Spanish (native) · English (C1)
+Jalisco, México · Spanish (native) · English (C1)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-paul--martinez--jaramillo-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paul-martinez-jaramillo)
 [![Email](https://img.shields.io/badge/Email-paul.jar4millo%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:paul.jar4millo@gmail.com)
 
----
+## Experience
 
-## What I'm doing right now
+**Junior Software Developer (remote internship), Hidaivé · October 2025–present**
 
-- **Junior Software Developer @ Hidaive Technology** (remote, since Oct 2025). building
-  an ASP.NET Core 8 platform for physical access-control turnstiles with
-  payment handling: IoT telemetry from field devices, cash reconciliation, collection routes,
-  service orders, invoicing, and six segmented user roles resolved through a custom scope layer.
-- **B.Eng. in Computer Science**, Instituto Tecnológico de Ciudad Guzmán (TecNM).
-  coursework and professional residency complete **December 2026**.
-- **Running a single-node Proxmox VE homelab** as code: DNS, cameras, reverse proxy and remote
-  access, all in unprivileged LXC. It's where I learned that I like infrastructure as much as
-  I like shipping features.
+- Built backend features and integrated controller APIs for a team-built access-control platform managing 50+ turnstiles across 10+ sites. My work covers IoT telemetry, cash reconciliation, reporting and access control for six roles. Stack: ASP.NET Core 10 MVC, EF Core and SQL Server.
+- Built GitHub Actions pipelines to build, test and deploy the platform, first to IIS and later to Linux with Docker. Automated Odoo add-on deployments from 30 minutes to 2.
+- Built Python and JavaScript tooling to move network-management data for 8,000+ clients between UISP instances, with 99.9% of records validated as correctly migrated. I also configure and maintain on-premises Debian servers.
 
----
+## Public projects
 
-## Stack
+- **[SecondBrain](https://github.com/paul-jar4millo/SecondBrain)** — Open-source, self-hosted workspace built with AI coding agents. A Node.js service, MCP server and CLI let agents work with a Git-versioned Markdown knowledge base. GitHub Actions runs automated tests and deploys releases to a Linux container. [Try the demo with sample data](https://paul-jar4millo.github.io/SecondBrain/?lang=en).
+- **[Proxmox Homelab](https://github.com/paul-jar4millo/Proxmox-Homelab)** — Configuration and documentation for a single-node Proxmox VE host running DNS filtering, a reverse proxy, a network video recorder and remote access with Tailscale. Built with Debian, LXC and Docker.
 
-**Build**
+## Education and training
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-
-**Run**
-
-![Linux](https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox_VE-E57000?style=flat-square&logo=proxmox&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Reverse_Proxy-009639?style=flat-square&logo=nginx&logoColor=white)
-![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-| Area | What I actually use it for |
-| --- | --- |
-| **Backend** | ASP.NET Core MVC, EF Core, SQL Server  |
-| **Frontend** | TypeScript, Tailwind CSS v4 |
-| **Infrastructure** | Proxmox VE, unprivileged LXC, Linux administration, reverse proxies, DNS |
-| **Networking** | VLAN-aware setups, VPN/tunnels, remote access without exposing the world to my LAN |
-| **Automation** | Python/JS data migrations, shell scripting, Git-tracked configuration |
-
----
-
-## Selected work
-
-### [Proxmox-Homelab](https://github.com/paul-jar4millo/Proxmox-Homelab)
-
-Single-node Proxmox VE homelab as code: DNS, cameras, reverse proxy and remote access, all in
-unprivileged LXC: what each container does, why it's configured that way, and how to bring it back from a backup.
-
-`Proxmox VE` · `LXC` · `Linux` · `Networking` · `Reverse proxy`
-
-### IntroSmartAccess — *private, professional work*
-
-Access-control and payment platform for turnstiles (ASP.NET Core 8 MVC, EF Core, SQL Server,
-Tailwind v4). Device telemetry, cash reconciliation, collection routing, service orders and
-invoicing, with six user roles enforced through a single scope-resolution abstraction.
-Happy to walk through the architecture in an interview.
-
-`ASP.NET Core` · `EF Core` · `SQL Server` · `IoT telemetry` · `RBAC`
-
----
-
-## Currently learning
-
-Infrastructure as Code (Terraform/OpenTofu + Ansible) and observability (Prometheus, Grafana,
-Loki)
+- **Ingeniería en Informática (Informatics Engineering)**, Instituto Tecnológico de Ciudad Guzmán (TecNM). Expected completion of coursework and professional residency: December 2026.
+- **Google Cloud Computing Foundations Certificate**, October 2026.
