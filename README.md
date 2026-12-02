@@ -9,7 +9,7 @@ Jalisco, México · Spanish (native) · English (C1)
 
 ## Experience
 
-**Junior Software Developer (remote internship), Hidaivé Technology · October 2025–present**
+**Software Engineer (remote internship), Hidaivé Technology · October 2025–present**
 
 - Built most of the backend for a team-built access control platform managing 50+ turnstiles across 10+ sites: IoT telemetry, cash-box reconciliation, invoicing, reporting, the controller boards' API integration and role-based access control for 6 roles. Stack: ASP.NET Core 10 MVC, EF Core, SQL Server.
 - Built GitHub Actions pipelines that build, test and deploy the platform, cutting deployments from 30 to 5 minutes, and moved hosting from IIS to Linux servers with Docker. Automated Odoo add-on deployments from 30 minutes to 2.
